@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PROTOTYPE — 주간 리포트 이메일 (가짜 데이터)</title>
+<style>
+  /* 이 스타일은 프로토타입 뷰어 전용. 실제 메일은 아래 <table> 안의 인라인 스타일만 사용한다. */
+  body { margin:0; background:#e9ecef; font-family: -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+  .viewer { padding: 24px 12px 96px; }
+  .variant { display:none; }
+  .variant.active { display:block; }
+  .bar { position:fixed; left:0; right:0; bottom:0; background:#111; color:#fff; padding:10px 16px; display:flex; gap:8px; align-items:center; font-size:13px; z-index:9; }
+  .bar a { color:#fff; text-decoration:none; padding:6px 12px; border-radius:6px; background:#333; }
+  .bar a.on { background:#4c6ef5; }
+  .bar .note { margin-left:auto; opacity:.7; }
+</style>
+</head>
+<body>
+<div class="viewer">
+
+<!-- ===================== 안 A: 요약 우선 (추천) ===================== -->
+<div class="variant" id="v1">
+<table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#e9ecef;">
+<tr><td align="center" style="padding:16px 0;">
+<table role="presentation" width="600" cellspacing="0" cellpadding="0" style="width:600px;max-width:100%;background:#ffffff;border-radius:8px;overflow:hidden;">
+  <tr><td style="background:#1f2937;color:#ffffff;padding:20px 28px;font-size:18px;font-weight:700;">
+    플래지어 주간 상품 유입 리포트
+    <div style="font-size:13px;font-weight:400;color:#cbd5e1;margin-top:4px;">2026-11-24(월) ~ 11-30(일) · 전주 대비</div>
+  </td></tr>
+
+  <tr><td style="padding:24px 28px 8px;">
+    <div style="font-size:15px;font-weight:700;color:#111827;margin-bottom:10px;">이번 주 알아야 할 것</div>
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="font-size:14px;line-height:1.55;color:#1f2937;">
+      <tr><td style="padding:6px 0;border-top:1px solid #f1f5f9;">
+        <span style="display:inline-block;background:#fee2e2;color:#b91c1c;font-size:11px;font-weight:700;padding:2px 6px;border-radius:4px;margin-right:6px;">급등</span>
+        <b>톰 넷플릭스 에디션 빈백 포켓 키링</b> 조회 <b>+312</b> (+184%, 482회). 유입 1위 인스타 68%. 11/26 릴스 게시 이후 집중.
+      </td></tr>
+      <tr><td style="padding:6px 0;border-top:1px solid #f1f5f9;">
+        <span style="display:inline-block;background:#fee2e2;color:#b91c1c;font-size:11px;font-weight:700;padding:2px 6px;border-radius:4px;margin-right:6px;">급등</span>
+        <b>톰팩 살로네 모듈형 압축 3인용 소파베드</b> 조회 <b>+205</b> (+41%, 706회). 네이버 검색 유입 +120. 광고 집행 여부 확인 필요.
+      </td></tr>
+      <tr><td style="padding:6px 0;border-top:1px solid #f1f5f9;">
+        <span style="display:inline-block;background:#fee2e2;color:#b91c1c;font-size:11px;font-weight:700;padding:2px 6px;border-radius:4px;margin-right:6px;">급등</span>
+        <b>린지홈 그래비티 3D 듀얼 메쉬 공부 의자</b> 조회 <b>+97</b> (전주 0회 → 97회). 신규 등록 상품, 유입 전부 직접·카카오.
+      </td></tr>
+      <tr><td style="padding:6px 0;border-top:1px solid #f1f5f9;">
+        <span style="display:inline-block;background:#dbeafe;color:#1d4ed8;font-size:11px;font-weight:700;padding:2px 6px;border-radius:4px;margin-right:6px;">채널</span>
+        인스타 비중 <b>31% → 38% (+7%p)</b>, 네이버 29% → 26% (−3%p), 광고 12% → 11%, 직접 20% → 18%. 상품 상세 조회 총 <b>5,812회</b> (+9%).
+      </td></tr>
+      <tr><td style="padding:6px 0;border-top:1px solid #f1f5f9;border-bottom:1px solid #f1f5f9;">
+        <span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:11px;font-weight:700;padding:2px 6px;border-radius:4px;margin-right:6px;">주의</span>
+        <b>아르베오 오브 모듈 패브릭 소파</b> 조회 <b>−41%</b> (390 → 231회). 지난주 광고 종료와 시점 일치.
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <tr><td style="padding:20px 28px 8px;">
+    <div style="font-size:15px;font-weight:700;color:#111827;margin-bottom:10px;">상품별 조회수 상위 10</div>
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="font-size:13px;color:#1f2937;border-collapse:collapse;">
+      <tr style="background:#f8fafc;color:#475569;font-size:12px;">
+        <th align="left" style="padding:8px 6px;border-bottom:1px solid #e2e8f0;">상품</th>
+        <th align="right" style="padding:8px 6px;border-bottom:1px solid #e2e8f0;">조회</th>
+        <th align="right" style="padding:8px 6px;border-bottom:1px solid #e2e8f0;">전주비</th>
+        <th align="left" style="padding:8px 6px;border-bottom:1px solid #e2e8f0;">상위 유입</th>
+      </tr>
+      <tr><td style="padding:8px 6px;border-bottom:1px solid #f1f5f9;">톰팩 살로네 압축 3인용 소파베드 <span style="color:#94a3b8;">#2582</span></td><td align="right" style="padding:8px 6px;border-bottom:1px solid #f1f5f9;">706</td><td align="right" style="padding:8px 6px;border-bottom:1px solid #f1f5f9;color:#b91c1c;">+41%</td><td style="padding:8px 6px;border-bottom:1px solid #f1f5f9;color:#475569;">네이버 44% · 인스타 21%</td></tr>
+      <tr><td style="padding:8px 6px;border-bottom:1px solid #f1f5f9;">톰 넷플릭스 에디션 빈백 포켓 키링 <span style="color:#94a3b8;">#2537</span></td><td align="right" style="padding:8px 6px;border-bottom:1px solid #f1f5f9;">482</td><td align="right" style="padding:8px 6px;border-bottom:1px solid #f1f5f9;color:#b91c1c;">+184%</td><td style="padding:8px 6px;border-bottom:1px solid #f1f5f9;color:#475569;">인스타 68% · 직접 15%</td></tr>
+      <tr><td style="padding:8px 6px;border-bottom:1px solid #f1f5f9;">톰 넷플릭스 에디션 1인용 빈백 소파 풋 스툴 <span style="color:#94a3b8;">#2536</span></td><td align="right" style="padding:8px 6px;border-bottom:1px solid #f1f5f9;">455</td><td align="right" style="padding:8px 6px;border-bottom:1px solid #f1f5f9;color:#b91c1c;">+22%</td><td style="padding:8px 6px;border-bottom:1px solid #f1f5f9;color:#475569;">인스타 52% · 네이버 23%</td></tr>
+      <tr><td style="padding:8px 6px;border-bottom:1px solid #f1f5f9;">바튠 피벗 회전 카우치 소파 3·4인용 <span style="color:#94a3b8;">#2575</span></td><td align="right" style="padding:8px 6px;border-bottom:1px solid #f1f5f9;">398</td><td align="right" style="padding:8px 6px;border-bottom:1px solid #f1f5f9;color:#475569;">+3%</td><td style="padding:8px 6px;border-bottom:1px solid #f1f5f9;color:#475569;">네이버 51% · 직접 20%</td></tr>
+      <tr><td style="padding:8px 6px;border-bottom:1px solid #f1f5f9;">톰 넷플릭스 에디션 빈백 빅 스툴 방석 <span style="color:#94a3b8;">#2538</span></td><td align="right" style="padding:8px 6px;border-bottom:1px solid #f1f5f9;">341</td><td align="right" style="padding:8px 6px;border-bottom:1px solid #f1f5f9;color:#b91c1c;">+18%</td><td style="padding:8px 6px;border-bottom:1px solid #f1f5f9;color:#475569;">인스타 47% · 광고 19%</td></tr>
+      <tr><td style="padding:8px 6px;border-bottom:1px solid #f1f5f9;">톰팩 살로네 압축 1인용 소파베드 <span style="color:#94a3b8;">#2574</span></td><td align="right" style="padding:8px 6px;border-bottom:1px solid #f1f5f9;">297</td><td align="right" style="padding:8px 6px;border-bottom:1px solid #f1f5f9;color:#475569;">−6%</td><td style="padding:8px 6px;border-bottom:1px solid #f1f5f9;color:#475569;">네이버 39% · 직접 27%</td></tr>
+      <tr><td style="padding:8px 6px;border-bottom:1px solid #f1f5f9;">리고리고 LP수납장 책장 거실장 <span style="color:#94a3b8;">#2571</span></td><td align="right" style="padding:8px 6px;border-bottom:1px solid #f1f5f9;">264</td><td align="right" style="padding:8px 6px;border-bottom:1px solid #f1f5f9;color:#475569;">+9%</td><td style="padding:8px 6px;border-bottom:1px solid #f1f5f9;color:#475569;">네이버 58% · 기타 14%</td></tr>
+      <tr><td style="padding:8px 6px;border-bottom:1px solid #f1f5f9;">아르베오 오브 모듈 패브릭 소파 <span style="color:#94a3b8;">#2583</span></td><td align="right" style="padding:8px 6px;border-bottom:1px solid #f1f5f9;">231</td><td align="right" style="padding:8px 6px;border-bottom:1px solid #f1f5f9;color:#1d4ed8;">−41%</td><td style="padding:8px 6px;border-bottom:1px solid #f1f5f9;color:#475569;">직접 35% · 네이버 30%</td></tr>
+      <tr><td style="padding:8px 6px;border-bottom:1px solid #f1f5f9;">톰 넷플릭스 에디션 빈백 멀티 쿠션 <span style="color:#94a3b8;">#2541</span></td><td align="right" style="padding:8px 6px;border-bottom:1px solid #f1f5f9;">212</td><td align="right" style="padding:8px 6px;border-bottom:1px solid #f1f5f9;color:#b91c1c;">+27%</td><td style="padding:8px 6px;border-bottom:1px solid #f1f5f9;color:#475569;">인스타 61% · 직접 18%</td></tr>
+      <tr><td style="padding:8px 6px;border-bottom:1px solid #f1f5f9;">로메브 커브 라운지 흔들 의자 리클라이너 <span style="color:#94a3b8;">#2576</span></td><td align="right" style="padding:8px 6px;border-bottom:1px solid #f1f5f9;">188</td><td align="right" style="padding:8px 6px;border-bottom:1px solid #f1f5f9;color:#475569;">+1%</td><td style="padding:8px 6px;border-bottom:1px solid #f1f5f9;color:#475569;">네이버 46% · 광고 22%</td></tr>
+    </table>
+    <div style="font-size:12px;color:#64748b;margin-top:10px;">전체 상품은 구글 시트 → <a href="#" style="color:#2563eb;">플래지어 상품 유입 통계</a> 의 "주간 요약" 탭</div>
+  </td></tr>
+
+  <tr><td style="padding:16px 28px 24px;">
+    <div style="font-size:15px;font-weight:700;color:#111827;margin-bottom:10px;">유입 채널 비중</div>
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="font-size:13px;color:#1f2937;">
+      <tr><td width="70" style="padding:4px 0;">인스타</td><td style="padding:4px 0;"><div style="background:#e0e7ff;height:12px;width:38%;border-radius:3px;"></div></td><td width="110" align="right" style="padding:4px 0;color:#475569;">38% (+7%p)</td></tr>
+      <tr><td style="padding:4px 0;">네이버</td><td style="padding:4px 0;"><div style="background:#d1fae5;height:12px;width:26%;border-radius:3px;"></div></td><td align="right" style="padding:4px 0;color:#475569;">26% (−3%p)</td></tr>
+      <tr><td style="padding:4px 0;">직접</td><td style="padding:4px 0;"><div style="background:#e2e8f0;height:12px;width:18%;border-radius:3px;"></div></td><td align="right" style="padding:4px 0;color:#475569;">18% (−2%p)</td></tr>
+      <tr><td style="padding:4px 0;">광고</td><td style="padding:4px 0;"><div style="background:#fde68a;height:12px;width:11%;border-radius:3px;"></div></td><td align="right" style="padding:4px 0;color:#475569;">11% (−1%p)</td></tr>
+      <tr><td style="padding:4px 0;">기타</td><td style="padding:4px 0;"><div style="background:#e2e8f0;height:12px;width:5%;border-radius:3px;"></div></td><td align="right" style="padding:4px 0;color:#475569;">5% (−1%p)</td></tr>
+      <tr><td style="padding:4px 0;">미분류</td><td style="padding:4px 0;"><div style="background:#e2e8f0;height:12px;width:2%;border-radius:3px;"></div></td><td align="right" style="padding:4px 0;color:#475569;">2% (0%p)</td></tr>
+    </table>
+  </td></tr>
+
+  <tr><td style="background:#f8fafc;color:#64748b;font-size:11px;line-height:1.6;padding:14px 28px;border-top:1px solid #e2e8f0;">
+    데이터: GA4 속성 291325026 · 시간대 Asia/Seoul · 추출 2026-12-03 07:12 · 조회수 = 상품 상세 page_view · 급등 = 주 50회 이상 중 증가 건수 상위 · (other) 행 손실 없음 · 샘플링 없음<br>
+    이 메일은 매주 수요일 자동 발송됩니다. 문의: 운영팀
+  </td></tr>
+</table>
+</td></tr>
+</table>
+</div>
+
+<!-- ===================== 안 B: 표 중심 (한눈에 숫자) ===================== -->
+<div class="variant" id="v2">
+<table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#e9ecef;">
+<tr><td align="center" style="padding:16px 0;">
+<table role="presentation" width="640" cellspacing="0" cellpadding="0" style="width:640px;max-width:100%;background:#ffffff;">
+  <tr><td style="padding:20px 24px 6px;font-size:17px;font-weight:700;color:#111827;">[주간] 상품 유입 리포트 · 11/24~11/30</td></tr>
+  <tr><td style="padding:0 24px 14px;font-size:13px;color:#475569;">상세 조회 5,812회 (+9%) · 인스타 38% (+7%p) · 네이버 26% (−3%p) · 급등 3 · 급락 1</td></tr>
+  <tr><td style="padding:0 24px 20px;">
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="font-size:12px;color:#1f2937;border-collapse:collapse;">
+      <tr style="background:#111827;color:#fff;">
+        <th align="left" style="padding:7px 6px;">상품</th>
+        <th align="right" style="padding:7px 6px;">이번주</th>
+        <th align="right" style="padding:7px 6px;">전주</th>
+        <th align="right" style="padding:7px 6px;">증감</th>
+        <th align="right" style="padding:7px 6px;">인스타</th>
+        <th align="right" style="padding:7px 6px;">네이버</th>
+        <th align="right" style="padding:7px 6px;">광고</th>
+        <th align="right" style="padding:7px 6px;">직접</th>
+      </tr>
+      <tr style="background:#fff7ed;"><td style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">톰팩 살로네 압축 3인용 소파베드</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">706</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;color:#6b7280;">501</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;color:#b91c1c;font-weight:700;">+205</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">148</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">311</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">71</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">120</td></tr>
+      <tr style="background:#fff7ed;"><td style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">톰 넷플릭스 에디션 빈백 포켓 키링</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">482</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;color:#6b7280;">170</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;color:#b91c1c;font-weight:700;">+312</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">328</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">41</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">12</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">72</td></tr>
+      <tr><td style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">톰 넷플릭스 1인용 빈백 소파 풋 스툴</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">455</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;color:#6b7280;">373</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;color:#b91c1c;">+82</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">237</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">105</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">40</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">55</td></tr>
+      <tr><td style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">바튠 피벗 회전 카우치 소파</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">398</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;color:#6b7280;">386</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">+12</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">60</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">203</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">48</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">80</td></tr>
+      <tr><td style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">톰 넷플릭스 빈백 빅 스툴 방석</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">341</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;color:#6b7280;">289</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;color:#b91c1c;">+52</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">160</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">71</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">65</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">30</td></tr>
+      <tr><td style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">톰팩 살로네 압축 1인용 소파베드</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">297</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;color:#6b7280;">316</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;color:#1d4ed8;">−19</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">55</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">116</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">30</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">80</td></tr>
+      <tr><td style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">리고리고 LP수납장 책장 거실장</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">264</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;color:#6b7280;">242</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">+22</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">20</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">153</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">18</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">40</td></tr>
+      <tr style="background:#eff6ff;"><td style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">아르베오 오브 모듈 패브릭 소파</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">231</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;color:#6b7280;">390</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;color:#1d4ed8;font-weight:700;">−159</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">30</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">69</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">8</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">81</td></tr>
+      <tr><td style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">톰 넷플릭스 빈백 멀티 쿠션</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">212</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;color:#6b7280;">167</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;color:#b91c1c;">+45</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">129</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">25</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">10</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">38</td></tr>
+      <tr style="background:#fff7ed;"><td style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">린지홈 그래비티 3D 듀얼 메쉬 공부 의자</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">97</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;color:#6b7280;">0</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;color:#b91c1c;font-weight:700;">+97</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">0</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">0</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">0</td><td align="right" style="padding:7px 6px;border-bottom:1px solid #e5e7eb;">61</td></tr>
+      <tr style="background:#f3f4f6;font-weight:700;"><td style="padding:7px 6px;">전체 (상품 상세 조회)</td><td align="right" style="padding:7px 6px;">5,812</td><td align="right" style="padding:7px 6px;color:#6b7280;">5,331</td><td align="right" style="padding:7px 6px;color:#b91c1c;">+481</td><td align="right" style="padding:7px 6px;">2,209</td><td align="right" style="padding:7px 6px;">1,511</td><td align="right" style="padding:7px 6px;">639</td><td align="right" style="padding:7px 6px;">1,046</td></tr>
+    </table>
+    <div style="font-size:11px;color:#6b7280;margin-top:8px;">주황 = 급등(증가 건수 상위 3, 주 50회 이상) · 파랑 = 급락 · 전체 표는 구글 시트</div>
+  </td></tr>
+  <tr><td style="background:#f8fafc;color:#64748b;font-size:11px;line-height:1.6;padding:12px 24px;border-top:1px solid #e2e8f0;">GA4 291325026 · Asia/Seoul · 추출 2026-12-03 07:12 · 조회수 = 상품 상세 page_view · (other) 손실 없음</td></tr>
+</table>
+</td></tr>
+</table>
+</div>
+
+<!-- ===================== 안 C: 카드형 (모바일 우선) ===================== -->
+<div class="variant" id="v3">
+<table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#e9ecef;">
+<tr><td align="center" style="padding:16px 0;">
+<table role="presentation" width="420" cellspacing="0" cellpadding="0" style="width:420px;max-width:100%;">
+  <tr><td style="padding:0 0 12px;font-size:16px;font-weight:700;color:#111827;">이번 주 상품 유입 · 11/24~30</td></tr>
+
+  <tr><td style="padding:0 0 10px;">
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#111827;color:#fff;border-radius:10px;">
+      <tr>
+        <td style="padding:14px 16px;" width="33%"><div style="font-size:11px;color:#9ca3af;">상세 조회</div><div style="font-size:20px;font-weight:700;">5,812</div><div style="font-size:11px;color:#fca5a5;">+9%</div></td>
+        <td style="padding:14px 16px;" width="33%"><div style="font-size:11px;color:#9ca3af;">인스타 비중</div><div style="font-size:20px;font-weight:700;">38%</div><div style="font-size:11px;color:#fca5a5;">+7%p</div></td>
+        <td style="padding:14px 16px;" width="33%"><div style="font-size:11px;color:#9ca3af;">네이버 비중</div><div style="font-size:20px;font-weight:700;">26%</div><div style="font-size:11px;color:#93c5fd;">−3%p</div></td>
+      </tr>
+    </table>
+  </td></tr>
+
+  <tr><td style="padding:8px 0 6px;font-size:13px;font-weight:700;color:#374151;">급등 상품</td></tr>
+  <tr><td style="padding:0 0 8px;">
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#fff;border-radius:10px;border-left:4px solid #ef4444;">
+      <tr><td style="padding:12px 14px;">
+        <div style="font-size:14px;font-weight:700;color:#111827;">톰 넷플릭스 에디션 빈백 포켓 키링</div>
+        <div style="font-size:13px;color:#374151;margin-top:4px;">482회 · <b style="color:#b91c1c;">+312 (+184%)</b></div>
+        <div style="font-size:12px;color:#6b7280;margin-top:4px;">인스타 68% · 직접 15% · 11/26 릴스 이후 집중</div>
+      </td></tr>
+    </table>
+  </td></tr>
+  <tr><td style="padding:0 0 8px;">
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#fff;border-radius:10px;border-left:4px solid #ef4444;">
+      <tr><td style="padding:12px 14px;">
+        <div style="font-size:14px;font-weight:700;color:#111827;">톰팩 살로네 압축 3인용 소파베드</div>
+        <div style="font-size:13px;color:#374151;margin-top:4px;">706회 · <b style="color:#b91c1c;">+205 (+41%)</b></div>
+        <div style="font-size:12px;color:#6b7280;margin-top:4px;">네이버 44% · 인스타 21% · 네이버 검색 +120</div>
+      </td></tr>
+    </table>
+  </td></tr>
+  <tr><td style="padding:0 0 8px;">
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#fff;border-radius:10px;border-left:4px solid #ef4444;">
+      <tr><td style="padding:12px 14px;">
+        <div style="font-size:14px;font-weight:700;color:#111827;">린지홈 그래비티 3D 듀얼 메쉬 공부 의자</div>
+        <div style="font-size:13px;color:#374151;margin-top:4px;">97회 · <b style="color:#b91c1c;">+97 (전주 0회)</b></div>
+        <div style="font-size:12px;color:#6b7280;margin-top:4px;">직접 63% · 카카오 29% · 신규 등록</div>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <tr><td style="padding:8px 0 6px;font-size:13px;font-weight:700;color:#374151;">급락 상품</td></tr>
+  <tr><td style="padding:0 0 8px;">
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#fff;border-radius:10px;border-left:4px solid #3b82f6;">
+      <tr><td style="padding:12px 14px;">
+        <div style="font-size:14px;font-weight:700;color:#111827;">아르베오 오브 모듈 패브릭 소파</div>
+        <div style="font-size:13px;color:#374151;margin-top:4px;">231회 · <b style="color:#1d4ed8;">−159 (−41%)</b></div>
+        <div style="font-size:12px;color:#6b7280;margin-top:4px;">직접 35% · 네이버 30% · 지난주 광고 종료</div>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <tr><td style="padding:8px 0 6px;font-size:13px;font-weight:700;color:#374151;">조회 상위 5</td></tr>
+  <tr><td style="padding:0 0 8px;">
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#fff;border-radius:10px;font-size:13px;color:#1f2937;">
+      <tr><td style="padding:10px 14px;border-bottom:1px solid #f1f5f9;">1. 톰팩 살로네 3인용 소파베드</td><td align="right" style="padding:10px 14px;border-bottom:1px solid #f1f5f9;">706 <span style="color:#b91c1c;">▲</span></td></tr>
+      <tr><td style="padding:10px 14px;border-bottom:1px solid #f1f5f9;">2. 톰 넷플릭스 빈백 포켓 키링</td><td align="right" style="padding:10px 14px;border-bottom:1px solid #f1f5f9;">482 <span style="color:#b91c1c;">▲</span></td></tr>
+      <tr><td style="padding:10px 14px;border-bottom:1px solid #f1f5f9;">3. 톰 넷플릭스 1인용 빈백 풋 스툴</td><td align="right" style="padding:10px 14px;border-bottom:1px solid #f1f5f9;">455 <span style="color:#b91c1c;">▲</span></td></tr>
+      <tr><td style="padding:10px 14px;border-bottom:1px solid #f1f5f9;">4. 바튠 피벗 회전 카우치 소파</td><td align="right" style="padding:10px 14px;border-bottom:1px solid #f1f5f9;">398 <span style="color:#9ca3af;">–</span></td></tr>
+      <tr><td style="padding:10px 14px;">5. 톰 넷플릭스 빈백 빅 스툴 방석</td><td align="right" style="padding:10px 14px;">341 <span style="color:#b91c1c;">▲</span></td></tr>
+    </table>
+  </td></tr>
+
+  <tr><td style="padding:10px 0 0;font-size:11px;color:#6b7280;line-height:1.6;">전체 표는 <a href="#" style="color:#2563eb;">구글 시트</a> · GA4 · Asia/Seoul · 추출 12-03 07:12</td></tr>
+</table>
+</td></tr>
+</table>
+</div>
+
+</div>
+
+<div class="bar">
+  <span>PROTOTYPE · 가짜 데이터</span>
+  <a href="#" id="b1" onclick="return show('1')">A 요약 우선</a>
+  <a href="#" id="b2" onclick="return show('2')">B 표 중심</a>
+  <a href="#" id="b3" onclick="return show('3')">C 카드형</a>
+  <span class="note">실제 메일은 이 하단 바 없이 본문만 발송</span>
+</div>
+<script>
+  function show(v) {
+    ['1','2','3'].forEach(function (k) {
+      document.getElementById('v' + k).classList.toggle('active', k === v);
+      document.getElementById('b' + k).classList.toggle('on', k === v);
+    });
+    window.scrollTo(0, 0);
+    return false;
+  }
+  show((new URLSearchParams(location.search).get('v')) || '1');
+</script>
+</body>
+</html>
